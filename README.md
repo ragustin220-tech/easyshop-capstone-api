@@ -32,3 +32,8 @@ Implemented `CategoriesController` and `CategoryService` from stubs.
 **Bug 2: Product stock didn't save.** `ProductService.update()` copied every field from the request except `stock`, so stock changes returned OK but never saved. I added the missing `existing.setStock(product.getStock())`.
 
 Both fixes are covered by unit tests in `ProductServiceTest`.
+
+## How to Run
+1. Run `database/create_database_easyshop.sql` in MySQL Workbench
+2. Open the project in IntelliJ and run `ECommerceApplication`
+3. Open the EasyShop website (`index.html`) or test the API in Insomnia at `http://localhost:8080`
