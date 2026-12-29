@@ -37,3 +37,23 @@ Both fixes are covered by unit tests in `ProductServiceTest`.
 1. Run `database/create_database_easyshop.sql` in MySQL Workbench
 2. Open the project in IntelliJ and run `ECommerceApplication`
 3. Open the EasyShop website (`index.html`) or test the API in Insomnia at `http://localhost:8080`
+## Screenshots
+
+### EasyShop website
+<img width="1913" height="1141" alt="Screenshot 2026-12-29 160526" src="https://github.com/user-attachments/assets/954a6caa-e660-4251-8c73-5897ad713abf" />
+
+### Insomnia: Phase 1 tests (all passing)
+<img width="1916" height="1148" alt="Screenshot 2026-12-29 133750" src="https://github.com/user-attachments/assets/f3c44141-94cb-4904-b9e2-7040e468beb4" />
+
+
+### Insomnia: Phase 2 before and after the bug fixes
+Before:
+<img width="1914" height="1098" alt="Screenshot 2026-12-29 102852" src="https://github.com/user-attachments/assets/784aa1ac-7551-430f-938b-3d6707222e49" />
+<img width="1914" height="1098" alt="Screenshot 2026-12-29 102852" src="https://github.com/user-attachments/assets/c7dcc0e8-796f-4d80-97fb-a8380d87f780" />
+
+After:
+<img width="1916" height="1148" alt="Screenshot 2026-12-29 133750" src="https://github.com/user-attachments/assets/b1063db0-e14b-4eaa-b34c-226baefbb0f2" />
+
+### Unit tests
+<img width="1904" height="1138" alt="Screenshot 2026-12-29 145333" src="https://github.com/user-attachments/assets/577fa05f-0111-41aa-8569-e9ad8490676b" />
+
