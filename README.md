@@ -72,5 +72,12 @@ After:
 ### Unit tests
 <img width="1904" height="1138" alt="Screenshot 2026-12-29 145333" src="https://github.com/user-attachments/assets/577fa05f-0111-41aa-8569-e9ad8490676b" />
 
+### Future Versions 
+- Order History
+- Product Reviews and star rating
+- Discount Code
+- Customer Support
+- Order tracking
+
 ## Project Board
 https://github.com/users/ragustin220-tech/projects/2/views/1?layout=board
