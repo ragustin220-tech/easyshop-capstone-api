@@ -37,6 +37,10 @@ Both fixes are covered by unit tests in `ProductServiceTest`.
 1. Run `database/create_database_easyshop.sql` in MySQL Workbench
 2. Open the project in IntelliJ and run `ECommerceApplication`
 3. Open the EasyShop website (`index.html`) or test the API in Insomnia at `http://localhost:8080`
+
+## Architecture
+<img width="692" height="622" alt="EasyShop drawio" src="https://github.com/user-attachments/assets/e35dbc3f-b939-457e-95df-3a6cbee7499a" />
+
 ## Screenshots
 
 ### EasyShop website
