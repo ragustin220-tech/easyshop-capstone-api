@@ -45,6 +45,21 @@ Both fixes are covered by unit tests in `ProductServiceTest`.
 ### Insomnia: Phase 1 tests (all passing)
 <img width="1916" height="1148" alt="Screenshot 2026-12-29 133750" src="https://github.com/user-attachments/assets/f3c44141-94cb-4904-b9e2-7040e468beb4" />
 
+## Interesting Piece of Code
+
+This is the search logic in `ProductService.search()`:
+
+```java
+return products.stream()
+               .filter(p -> minPrice == null || p.getPrice().compareTo(minPrice) >= 0)
+               .filter(p -> maxPrice == null || p.getPrice().compareTo(maxPrice) <= 0)
+               .filter(p -> subCategory == null || subCategory.equalsIgnoreCase(p.getSubCategory()))
+               .toList();
+```
+
+This is where Bug 1 was hiding. There was one extra line, `.filter(Product::isFeatured)`, that kept only featured products, so every non-featured product disappeared from search results. I noticed that 
+every product the API returned was featured, traced it to this line, and removed it. I also wrote a
+unit test that failed when the bug was still in place.
 
 ### Insomnia: Phase 2 before and after the bug fixes
 Before:
